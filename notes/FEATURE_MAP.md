@@ -35,6 +35,8 @@
 
 ## 문제 2 — 회원가 (PRICING)
 
+- 문제 2 수정 뒤: `catalog/templatetags/member.py`의 `discount_rate` · `member_price`를 목록 · 상세 · 장바구니 · 주문 · 헤더 배너가 함께 쓴다. 이 파일이 바뀌면 문제 2 테스트 전부와 문제 1의 상세 · 목록 테스트를 돌린다. 배너(`header_extra.html`)가 쓰므로 사실상 전부 돌린다.
+
 | 기능 ID | 기능 | 코드 | 테스트 | 번호 |
 |---|---|---|---|---|
 | F-PRICING-001 | 일반 등급에는 모든 화면에서 정가가 보인다 | catalog/templatetags/member.py:member_price · catalog/shop_views.py:product_detail · catalog/shop_views.py:cart_view · catalog/shop_views.py:order_create · catalog/shop_views.py:order_complete | T-PRICING-001-FUNC-001 → test_p1_basic_tier_sees_list_price_everywhere<br>T-PRICING-001-FUNC-002 → test_p1_same_product_gold_gets_member_price | P1 |
